@@ -6,6 +6,9 @@
   "repository": "https://github.com/mauriballes/binary-tree.git",
   "author": "Mauricio Ballesteros",
   "license": "MIT",
+  "engines": {
+    "node": "^26.14.0"
+  },
   "scripts": {
     "start": "node index.js",
     "dev": "webpack serve --mode development --hot --open",
