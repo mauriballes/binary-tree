@@ -1,4 +1,4 @@
-import {DataSet, Network} from 'vis';
+import {DataSet, Network} from 'vis-network/standalone';
 import {Tree} from './models/Tree';
 
 export class App {
@@ -14,7 +14,8 @@ export class App {
       layout: {
         hierarchical: {
           direction: "UD",
-          sortMethod: "directed"
+          sortMethod: "directed",
+          shakeTowards: "roots"
         }
       },
       edges: {

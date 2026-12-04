@@ -1,5 +1,5 @@
 import { Leaf } from './Leaf';
-import { Edges, Nodes, NetworkData } from './Structures';
+import type { Edges, Nodes, NetworkData } from './Structures';
 
 export class Tree {
   // Attributes

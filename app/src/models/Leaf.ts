@@ -1,4 +1,4 @@
-import { Edges, Nodes } from './Structures';
+import type { Edges, Nodes } from './Structures';
 
 export class Leaf {
   // Attributes

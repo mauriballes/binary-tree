@@ -5,8 +5,7 @@ module.exports = {
     filename: 'bundle.min.js'
   },
   devServer: {
-    contentBase: "public",
-    filename: "bundle.min.js"
+    static: 'public'
   },
   resolve: {
     extensions: [ '.tsx', '.ts', '.js' ]
@@ -24,22 +23,16 @@ module.exports = {
         ]
       }, {
         test: /\.(svg|gif|png|eot|woff|ttf)$/,
-        use: {
-          loader: 'url-loader'
-        }
+        type: 'asset/inline'
       }, {
-        test: /\.js$/,
+        test: /\.(js|tsx?)$/,
         exclude: /(node_modules|bower_components)/,
         use: {
           loader: 'babel-loader',
           options: {
-            presets: ['es2015']
+            presets: ['@babel/preset-env', '@babel/preset-typescript']
           }
         }
-      }, {
-        test: /\.tsx?$/,
-        use: 'ts-loader',
-        exclude: /node_modules/
       }
     ]
   }
