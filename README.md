@@ -5,7 +5,7 @@ estos. Se creo con la funcionalidad de aprender Typescript, ES6 y Webpack.
 
 ## Stack
 
-- Node.js 26.14.0 (LTS)
+- Node.js 26.15.0 (LTS)
 - TypeScript 7 (solo para verificar tipos) y Babel 8 (`@babel/preset-env` y `@babel/preset-typescript`) para compilar
 - Webpack 5, webpack-cli 7 y webpack-dev-server 6
 - vis-network 10 para dibujar el arbol y SweetAlert 2.1 para las alertas
@@ -21,7 +21,7 @@ Si quieres puedes ver el funcionamiento de app ingresando en esta [url](https://
 
 ### Requisitos
 
-Necesitas Node.js 26.14.0 (LTS) y `npm`. La version esta fijada en `.nvmrc`, `.node-version`
+Necesitas Node.js 26.15.0 (LTS) y `npm`. La version esta fijada en `.nvmrc`, `.node-version`
 y en `engines` del `package.json`. Si usas `nvm`, dentro de la carpeta del proyecto ejecuta:
 
 `nvm install && nvm use`
@@ -60,8 +60,8 @@ app utilizando Nginx y PM2.
 
 ### Docker
 
-El `Dockerfile` compila la app con `node:26.14.0-alpine` (`npm ci && npm run build`) y la
-sirve como archivos estaticos con `nginx:1.30.8-alpine` en el puerto `80`:
+El `Dockerfile` compila la app con `node:26.15.0-alpine` (`npm ci && npm run build`) y la
+sirve como archivos estaticos con `nginx:1.30.9-alpine` en el puerto `80`:
 
 ```
 docker build -t mauriballes/binary-tree .
