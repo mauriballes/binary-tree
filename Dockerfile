@@ -1,5 +1,5 @@
 # Builder
-FROM node:26.15.0-alpine AS builder
+FROM node:26.15.1-alpine AS builder
 
 RUN mkdir /app && apk add --no-cache git
 

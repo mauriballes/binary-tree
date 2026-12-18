@@ -7,7 +7,7 @@
   "author": "Mauricio Ballesteros",
   "license": "MIT",
   "engines": {
-    "node": "^26.15.0"
+    "node": "^26.15.1"
   },
   "scripts": {
     "start": "node index.js",
@@ -20,15 +20,15 @@
     "vis-network": "10.1.7"
   },
   "devDependencies": {
-    "@babel/core": "8.1.5",
+    "@babel/core": "8.1.8",
     "@babel/preset-env": "8.1.5",
-    "@babel/preset-typescript": "8.1.5",
+    "@babel/preset-typescript": "8.1.8",
     "babel-loader": "10.1.1",
     "css-loader": "7.1.5",
     "style-loader": "4.0.0",
-    "typescript": "7.0.2",
-    "webpack": "5.113.0",
+    "typescript": "7.1.2",
+    "webpack": "5.114.0",
     "webpack-cli": "7.3.3",
-    "webpack-dev-server": "6.2.1"
+    "webpack-dev-server": "6.4.1"
   }
 }
