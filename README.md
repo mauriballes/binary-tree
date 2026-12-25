@@ -7,7 +7,7 @@ estos. Se creo con la funcionalidad de aprender Typescript, ES6 y Webpack.
 
 - Node.js 26.15.1 (LTS)
 - TypeScript 7 (solo para verificar tipos) y Babel 8 (`@babel/preset-env` y `@babel/preset-typescript`) para compilar
-- Webpack 5, webpack-cli 7 y webpack-dev-server 6
+- Webpack 5, webpack-cli 8 y webpack-dev-server 6
 - vis-network 10 para dibujar el arbol y SweetAlert 2.1 para las alertas
 - Bootstrap 5.3 y jQuery 4.1 (desde CDN), Pace 1.3 como preloader
 - Express 5 para servir la app de forma opcional
